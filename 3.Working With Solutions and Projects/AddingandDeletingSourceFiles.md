@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/User-Guide.aspx?doc=Add-Source-Files.html
 layout: page
 title: Working with Source Files, Projects and Solutions
 excerpt: Learn how to Add and Delete Source Files

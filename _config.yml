@@ -46,6 +46,7 @@ sticky_navigation: true
 
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
 
 # Exclude from processing.
 # The following items will not be processed, by default.
@@ -69,5 +70,4 @@ plugins:
 
 # Ensure Items don't appear at top of sidebar
 exclude:
-   - 404.html
    - feed.xml

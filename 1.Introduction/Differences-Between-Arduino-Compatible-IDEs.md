@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/Differences-Between-Arduino-Compatible-IDEs.aspx
 layout: page
 title: Differences Between Arduino Compatible IDEs
 excerpt: With so much choice of Arduino Development environments it can be hard to choose.  See our overview of the benefits and differences of the main ones here...

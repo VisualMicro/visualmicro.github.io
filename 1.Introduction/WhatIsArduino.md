@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/What-Is-Arduino-Information.aspx
 layout: page
 title: What Is Arduino?
 permalink: /Introduction/WhatIsArduino

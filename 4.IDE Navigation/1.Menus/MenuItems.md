@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/User-Guide.aspx?doc=Toolbar-And-Menu-Overview.html
 layout: page
 title: Menu Items
 excerpt: Learn how to use the Visual Micro Menus

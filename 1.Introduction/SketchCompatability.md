@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/User-Guide.aspx?doc=Compatibility.html
 layout: page
 title: Sketch Compatability
 excerpt: How to add new/existing source files to Arduino sketches, and how to delete files. Explains Arduino file types and examples for creating classes.

@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/User-Guide.aspx?doc=How-The-Tools-Play-Together.html
 layout: page
 title: How The Software Tools Work Together
 permalink: /Introduction/HowTheSoftwareToolsWorkTogether

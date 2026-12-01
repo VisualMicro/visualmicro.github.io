@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/User-Guide.aspx?doc=Getting-started-which-IDE.html
 layout: page
 title: Visual Studio or Atmel Studio
 permalink: /Introduction/VisualStudioOrAtmelStudio

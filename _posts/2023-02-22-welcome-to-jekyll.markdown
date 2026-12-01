@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.visualmicro.com/page/User-Guide.aspx?doc=index
 layout: post
 title:  "Welcome to Jekyll!"
 date:   2023-02-22 14:21:31 +0000
